@@ -535,6 +535,42 @@ background:linear-gradient(135deg,var(--tomato),var(--tomatoD));border:4px solid
 .vdOpt.ok{background:#c8e6c9}.vdOpt.ok span{background:#43a047;color:#fff}.vdOpt.bad{background:#ffcdd2}.vdOpt.bad span{background:#e53935;color:#fff}
 .vdFact{border-radius:14px;padding:10px 12px;font-size:13.5px}.vdFact.g{background:#e8f5e9;color:#1b5e20}.vdFact.r{background:#fff3e0;color:#bf360c}.vdFact p{margin:4px 0 0;color:#37474f}
 .vdRes{text-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center}.vdBig{font-size:70px}.vdStars{font-size:34px;color:#ffca28}.vdRes h3{font:800 26px FEB,system-ui;margin:8px 0}.vdCoins{font:800 22px FEB,system-ui;color:#ffca28}
+
+.g-blitz{background:linear-gradient(150deg,#ff6d00,#d50000);--sh:#7f0000;grid-column:1/-1;min-height:110px;flex-direction:row;align-items:center;gap:14px}
+.g-blitz .art{margin:0;font-size:58px;animation:bzZap 1.6s infinite}@keyframes bzZap{0%,80%,100%{transform:none}85%{transform:rotate(-12deg) scale(1.15)}90%{transform:rotate(10deg) scale(1.1)}}
+#blitz,#blitzPlay{background:radial-gradient(circle at 50% 0,#4a148c,#1a0533 70%)}
+#bzList{flex:1;overflow:auto;padding:12px 14px 30px}
+.bzHero{display:flex;gap:12px;align-items:center;background:linear-gradient(135deg,#ff6d00,#d50000);color:#fff;border-radius:18px;padding:12px 14px;box-shadow:0 5px 0 #7f0000}
+.bzBolt{font-size:46px}.bzHero b{display:block;font:800 17px FEB,system-ui}.bzHero small{font-size:12px;opacity:.9}
+.bzGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.bzG{border:0;border-radius:16px;padding:12px 8px;background:#fff;box-shadow:0 5px 0 var(--c);display:flex;flex-direction:column;align-items:center;gap:2px;font-family:inherit;border-top:6px solid var(--c)}
+.bzG:active{transform:translateY(4px);box-shadow:0 1px 0 var(--c)}.bzG span{font-size:32px}.bzG b{font:800 13.5px FEB,system-ui;color:#1a1a2e;text-align:center;line-height:1.15}.bzG small{font-size:11px;color:#757575}
+.bzG[data-g=mix]{grid-column:1/-1;background:linear-gradient(90deg,#fff,#f3e5f5)}
+.bzMore{color:#ce93d8;font-size:12px;text-align:center;margin-top:12px}
+#blitzPlay{overflow:hidden;position:relative}
+.bzTop{display:flex;align-items:center;gap:10px;padding:10px 12px 4px;color:#fff}
+.bzTime{width:54px;height:54px;border-radius:50%;background:#fff;color:#d50000;display:grid;place-items:center;font:800 24px FEB,system-ui;box-shadow:0 4px 0 #7f0000}
+.bzScoreBox{flex:1;text-align:center}.bzScoreBox small{display:block;font-size:11px;letter-spacing:.1em;color:#ce93d8}.bzScoreBox b{font:800 32px FEB,system-ui}
+.bzQuit{width:40px;height:40px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:18px}
+.bzBarW{height:10px;margin:6px 14px;border-radius:6px;background:#ffffff1f;overflow:hidden}.bzBarW i{display:block;height:100%;background:linear-gradient(90deg,#00e676,#ffea00)}.bzBarW i.hot{background:linear-gradient(90deg,#ff1744,#ff9100);animation:bzBlink .5s infinite alternate}
+@keyframes bzBlink{to{opacity:.5}}
+.bzCombo{height:30px;text-align:center;color:#ffd54f;font:800 16px FEB,system-ui;margin:4px 0}.bzCombo.x2{color:#ffab40}.bzCombo.x3{color:#ff6e40;font-size:19px}.bzCombo.x4{color:#ff1744;font-size:22px;text-shadow:0 0 12px #ff1744}
+#bzCard{padding:6px 14px;position:relative}#bzCard.in{animation:bzIn .22s ease-out}@keyframes bzIn{from{transform:translateX(40px);opacity:0}}
+#bzCard.shake{animation:bzShake .35s}@keyframes bzShake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.bzQ{background:#fff;border-radius:20px;padding:16px;min-height:150px;box-shadow:0 6px 0 #00000055}.bzQ small{color:#8e24aa;font-weight:800;font-size:11px;letter-spacing:.05em}.bzQ h3{margin:6px 0;font:800 20px FEB,system-ui;color:#1a237e;line-height:1.25}
+.bzClaim{margin-top:10px;background:#f3e5f5;border-radius:12px;padding:10px 12px;font-size:16px;color:#4a148c}.bzClaim b{font-family:FEB,system-ui}
+.bzBtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.bzBtns.col{grid-template-columns:1fr}
+.bzB{border:0;border-radius:16px;padding:18px 10px;font:800 19px FEB,system-ui;color:#fff;font-family:inherit}
+.bzB.t{background:#2e7d32;box-shadow:0 6px 0 #1b5e20}.bzB.f{background:#c62828;box-shadow:0 6px 0 #7f0000}.bzB.o{background:#fff;color:#1a237e;box-shadow:0 6px 0 #7e57c2;font-size:17px;padding:16px 12px}
+.bzB:active{transform:translateY(4px);box-shadow:none}.bzB.ok{outline:4px solid #00e676;background:#00c853;color:#fff}.bzB.bad{outline:4px solid #ff1744;filter:saturate(.6)}
+.bzReveal{margin-top:10px;background:#00c853;color:#fff;border-radius:12px;padding:8px 12px;font:800 15px FEB,system-ui;text-align:center}
+.bzFloat{position:absolute;left:50%;top:34%;transform:translateX(-50%);font:800 34px FEB,system-ui;pointer-events:none;animation:bzUp .8s ease-out forwards;text-shadow:0 2px 0 #0006}
+@keyframes bzUp{to{transform:translate(-50%,-70px);opacity:0}}
+.bzEnd{text-align:center}.bzBig{font-size:56px}.bzEnd h2{margin:2px 0}.bzPts{font:800 48px FEB,system-ui;color:#d50000;line-height:1}.bzPts small{display:block;font-size:13px;color:#757575}
+.bzStats{display:flex;gap:8px;margin:12px 0}.bzStats div{flex:1;background:#f3e5f5;border-radius:12px;padding:8px 4px}.bzStats b{display:block;font:800 19px FEB,system-ui;color:#4a148c}.bzStats small{font-size:11px;color:#757575}
+.bzCoin{font:800 20px FEB,system-ui;color:#f9a825;margin:4px 0}
+.bzMiss{text-align:left;background:#fff8e1;border-radius:12px;padding:8px 10px;margin:8px 0;max-height:34vh;overflow:auto}.bzMiss summary{font-weight:800;color:#e65100}
+.bzMiss div{border-top:1px solid #ffe0b2;padding:7px 0;font-size:13px}.bzMiss span{display:block;color:#2e7d32;font-weight:700}.bzMiss p{margin:2px 0 0;color:#5d4037;font-size:12px}
 </style>
 </head>
 <body>
@@ -579,6 +615,14 @@ background:linear-gradient(135deg,var(--tomato),var(--tomatoD));border:4px solid
   <section id="mind" class="screen feScreen">
     <div class="feHead"><button class="back" id="mindBack">←</button><h2>🧠 Mind Empire</h2><span class="chip">⭐ <span id="mindStars">0</span></span></div>
     <div id="mindList"></div>
+  </section>
+  <section id="blitz" class="screen feScreen">
+    <div class="feHead"><button class="back" id="bzBack">←</button><h2>⚡ Speed Blitz</h2><span class="chip">🪙 <span class="coinsTxt">0</span></span></div>
+    <div id="bzList"></div>
+  </section>
+  <section id="blitzPlay" class="screen feScreen">
+    <div class="bzTop"><div class="bzTime" id="bzTime">60</div><div class="bzScoreBox"><small>SCORE</small><b id="bzScore">0</b></div><button class="bzQuit" id="bzQuit">✕</button></div>
+    <div class="bzBarW"><i id="bzBar"></i></div><div class="bzCombo" id="bzCombo"></div><div id="bzCard"></div>
   </section>
   <section id="visa" class="screen feScreen">
     <div class="feHead"><button class="back" id="vsBack">←</button><h2>✈️ Study Abroad</h2><span class="chip">🌍 12</span></div>
@@ -1019,7 +1063,7 @@ let toastT;function toast(m){const t=$('toast');t.textContent=m;t.classList.add(
 function itemHTML(id,size,lv){const d=ITEMS[id];return `<div class="it ${d.coin?'coin':''}" style="--s:${size}px;width:${size}px;height:${size}px"><span class="e">${d.e}</span>${d.b?`<span class="bd">${d.b}</span>`:''}${lv&&!d.coin&&d.lv>1?`<span class="lv">${d.lv}</span>`:''}</div>`;}
 function setCoins(){document.querySelectorAll('.coinsTxt').forEach(e=>e.textContent=fmt(P.coins));}
 let curScreen='splash';
-const HEAVY_SCREENS=['hub','home','tycoon','ludo','snake','snakeMap','kc','kcMap','mindPlay','quizPlay','quiz','mind','visa'];
+const HEAVY_SCREENS=['hub','home','tycoon','ludo','snake','snakeMap','kc','kcMap','mindPlay','quizPlay','quiz','mind','visa','blitz'];
 function show(id){
   const prev=curScreen,changed=id!==curScreen;curScreen=id;
   const heavy=changed&&HEAVY_SCREENS.includes(id);
@@ -2741,7 +2785,7 @@ const QZ=(function(){
       if(n.classList.contains('lock'))return toast(avail(cur).includes(l)?'🔒 Pass the previous stage first':'⏳ This stage is coming soon');play(cur,l);});
     $('qzBack').onclick=()=>FE.goHub();$('qmBack').onclick=()=>{renderSubjects();show('quiz');};$('qpBack').onclick=quitPlay;}
   function summary(){let s=0,d=0;for(let i=1;i<=SUBJ.length;i++){if(avail(i).length)s++;d+=prog(i).filter(x=>x>0).length;}return{subjects:SUBJ.length,ready:s,cleared:d};}
-  return{reg,init,renderSubjects,back,summary,openSubject,_play:play,_ans:answer};
+  return{reg,init,renderSubjects,back,summary,openSubject,load,avail,SUBJ,_play:play,_ans:answer};
 })();
 
 /* ---------- winding stage path (shared by Quiz Empire & Mind Empire) ---------- */
@@ -2787,7 +2831,8 @@ const FE=(function(){
       <div class="gcard g-mind" data-g="mind"><span class="tag">NEW</span><div class="art">🧠</div><h3>Mind Empire</h3><small>Level ${Math.min(mdone+1,MIND_N)} / ${MIND_N} · puzzles & quiz</small></div>
       <div class="gcard g-clash" data-g="clash"><span class="tag">NEW · 21 BATTLES</span><div class="art">⚔️</div><div><h3>Kingdom Clash</h3><small>${KC.summary()}/21 forts won · build a deck & storm the towers!</small></div></div>
       <div class="gcard g-quiz" data-g="quiz"><span class="tag">42 SUBJECTS</span><div class="art">🎓</div><div><h3>Quiz Empire</h3><small>${(()=>{const q=QZ.summary();return q.cleared?q.cleared+' stages cleared · ':'';})()}Learn something new in every question!</small></div></div>
-      <div class="gcard g-visa" data-g="visa"><span class="tag">NEW · 12 COUNTRIES</span><div class="art">✈️</div><div><h3>Study Abroad Guide</h3><small>Student visa steps, documents & money rules – then take the quiz!</small></div></div>`;
+      <div class="gcard g-visa" data-g="visa"><span class="tag">NEW · 12 COUNTRIES</span><div class="art">✈️</div><div><h3>Study Abroad Guide</h3><small>Student visa steps, documents & money rules – then take the quiz!</small></div></div>
+      <div class="gcard g-blitz" data-g="blitz"><span class="tag">NEW · 60 SEC</span><div class="art">⚡</div><div><h3>Speed Blitz</h3><small>${BZ.summary()?'🏆 Best '+BZ.summary()+' pts · ':''}Rapid trivia in every genre – beat the clock!</small></div></div>`;
     const tips=['Spot the difference to sharpen your eyes 👀','Roll a 6 to bring a Ludo token out 🎲','Ladders lift you up – snakes slide you down 🐍','Earn coins in every game – spend them in Pizza Rush 🍕'];
     $('hubTip').innerHTML=`<div class="e">👑</div><div><b>Welcome to Fun Empire!</b><small>${tips[rnd(tips.length)]}</small></div>`;}
   function openGame(g){audio();
@@ -2797,7 +2842,8 @@ const FE=(function(){
     else if(g==='mind'){renderMind();show('mind');}
     else if(g==='quiz'){QZ.renderSubjects();show('quiz');}
     else if(g==='clash'){KC.openMap();}
-    else if(g==='visa'){VISA.open();show('visa');}}
+    else if(g==='visa'){VISA.open();show('visa');}
+    else if(g==='blitz'){BZ.open();show('blitz');}}
   function goHub(){renderHub();show('hub');}
 
   /* ---------------- setup modal (Ludo / Saap Seedi) ---------------- */
@@ -3268,7 +3314,7 @@ const FE=(function(){
   /* ---------------- back handling ---------------- */
   function back(){
     if($('hub').classList.contains('on'))return'exit';
-    const q=VISA.back()||QZ.back()||KC.back();if(q)return q;
+    const q=BZ.back()||VISA.back()||QZ.back()||KC.back();if(q)return q;
     if($('home').classList.contains('on')){goHub();return'stay';}
     if($('ludo').classList.contains('on')){LUDO.confirmQuit();return'stay';}
     if($('snake').classList.contains('on')){SNAKE.confirmQuit();return'stay';}
@@ -3760,7 +3806,77 @@ const VISA=(function(){
   return{init,open,back};
 })();
 
-FE.init();QZ.init();KC.init();VISA.init();$('homeHub').onclick=()=>FE.goHub();
+/* =====================================================================
+   SPEED BLITZ – 60-second rapid trivia (True/False + quick pick) built from
+   Quiz Empire question banks. Pick a genre or Mixed. Combo multiplier.
+   ===================================================================== */
+const BZ=(function(){
+  const TIME=60,PEN=3;
+  let g=null,tmr=0,raf=0;
+  const S=()=>{const f=P.fe||(P.fe={});if(!f.blitz||typeof f.blitz!=='object')f.blitz={};return f.blitz;};
+  const genres=()=>{const L=[];for(let i=1;i<=QZ.SUBJ.length;i++)if(QZ.avail(i).length)L.push(i);return L;};
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+  const mult=c=>c>=10?4:c>=6?3:c>=3?2:1;
+  function open(){const b=S(),G=genres();
+    const tile=(k,ic,n,col)=>`<button class="bzG" data-g="${k}" style="--c:${col}"><span>${ic}</span><b>${esc(n)}</b><small>${b[k]?'🏆 Best '+b[k]:'Not played yet'}</small></button>`;
+    $('bzList').innerHTML=`<div class="bzHero"><div class="bzBolt">⚡</div><div><b>60 seconds. How many can you get?</b><small>True/False & quick-pick questions · streaks multiply your points up to ×4 · wrong answer = −${PEN}s</small></div></div>
+      <div class="bzGrid">${tile('mix','🌈','Mixed – all genres','#7b1fa2')}${G.map(i=>{const[n,ic,col]=QZ.SUBJ[i-1];return tile(i,ic,n,col);}).join('')}</div>
+      <p class="bzMore">📚 More genres appear here automatically when you upload new Quiz Empire CSVs.</p>`;}
+  async function start(key){const ids=key==='mix'?genres():[+key];toast('⚡ Loading questions…');
+    const pool=[];for(const id of ids){const d=await QZ.load(id);if(!d)continue;for(const l in d)for(const q of d[l])pool.push({id,l:+l,q});}
+    if(pool.length<10)return toast('Not enough questions in this genre yet');
+    pool.sort((a,b)=>a.l-b.l);
+    g={key,pool,used:new Set(),score:0,good:0,bad:0,combo:0,best:0,n:0,end:performance.now()+TIME*1000,miss:[],lock:false};
+    show('blitzPlay');$('bzScore').textContent='0';$('bzCombo').className='bzCombo';next();
+    cancelAnimationFrame(raf);const tick=()=>{if(!g)return;const left=Math.max(0,(g.end-performance.now())/1000);
+      $('bzTime').textContent=Math.ceil(left);$('bzBar').style.width=(left/TIME*100)+'%';$('bzBar').classList.toggle('hot',left<10);
+      if(left<=0)return finish();raf=requestAnimationFrame(tick);};raf=requestAnimationFrame(tick);}
+  function pick(){/* window moves up through the levels as the player answers more */
+    const N=g.pool.length,w=Math.min(N,Math.max(15,Math.floor(N*.25))),s=Math.min(N-w,Math.floor(g.n*N/60));
+    for(let t=0;t<40;t++){const k=s+Math.floor(Math.random()*w);if(!g.used.has(k)){g.used.add(k);return g.pool[k];}}
+    return g.pool[Math.floor(Math.random()*N)];}
+  function next(){g.lock=false;const it=pick(),q=it.q,opts=[q[1],q[2],q[3],q[4]],ans=opts[q[5]];
+    const wrong=shuf(opts.filter((_,i)=>i!==q[5]))[0];const[sn,si]=QZ.SUBJ[it.id-1];
+    let html,cor;
+    if(Math.random()<.5){const shown=Math.random()<.5?ans:wrong;cor=shown===ans?'T':'F';
+      html=`<div class="bzQ"><small>${si} ${esc(sn)} · TRUE OR FALSE?</small><h3>${esc(q[0])}</h3><div class="bzClaim">Answer: <b>${esc(shown)}</b></div></div>
+        <div class="bzBtns"><button class="bzB t" data-a="T">✔ TRUE</button><button class="bzB f" data-a="F">✖ FALSE</button></div>`;}
+    else{const two=shuf([ans,wrong]);cor=two.indexOf(ans)+'';
+      html=`<div class="bzQ"><small>${si} ${esc(sn)} · QUICK PICK</small><h3>${esc(q[0])}</h3></div>
+        <div class="bzBtns col">${two.map((o,i)=>`<button class="bzB o" data-a="${i}">${esc(o)}</button>`).join('')}</div>`;}
+    g.cur={q,ans,cor};const c=$('bzCard');c.innerHTML=html;c.classList.remove('in');void c.offsetWidth;c.classList.add('in');
+    c.querySelectorAll('.bzB').forEach(b=>b.onclick=()=>answer(b));}
+  function answer(b){if(!g||g.lock)return;g.lock=true;g.n++;const ok=b.dataset.a===g.cur.cor;
+    if(ok){g.combo++;g.best=Math.max(g.best,g.combo);g.good++;const pts=10*mult(g.combo);g.score+=pts;b.classList.add('ok');float('+'+pts,'#43a047');try{SFX.coin();}catch(e){}}
+    else{g.combo=0;g.bad++;g.end-=PEN*1000;b.classList.add('bad');float('−'+PEN+'s','#e53935');try{SFX.bad();}catch(e){}
+      g.miss.push(g.cur);$('bzCard').classList.add('shake');
+      const r=document.createElement('div');r.className='bzReveal';r.innerHTML='✅ '+esc(g.cur.ans);$('bzCard').appendChild(r);}
+    $('bzScore').textContent=g.score;const m=mult(g.combo);const cb=$('bzCombo');
+    cb.textContent=g.combo>=3?`🔥 ${g.combo} streak · ×${m}`:g.combo?`${g.combo} in a row`:'';cb.className='bzCombo'+(m>1?' x'+m:'');
+    clearTimeout(tmr);tmr=setTimeout(()=>{$('bzCard').classList.remove('shake');if(g&&g.end>performance.now())next();},ok?280:900);}
+  function float(t,c){const e=document.createElement('div');e.className='bzFloat';e.textContent=t;e.style.color=c;$('blitzPlay').appendChild(e);setTimeout(()=>e.remove(),800);}
+  function finish(){if(!g)return;cancelAnimationFrame(raf);clearTimeout(tmr);const r=g;g=null;
+    const b=S(),prev=b[r.key]||0,nb=r.score>prev;if(nb)b[r.key]=r.score;
+    const coins=Math.floor(r.score/20)+(nb&&prev?10:0);if(coins)P.coins+=coins;save();try{setCoins();}catch(e){}
+    try{r.score?SFX.unlock():SFX.bad();}catch(e){}
+    const acc=r.n?Math.round(r.good/r.n*100):0;
+    openModal(`<div class="bzEnd"><div class="bzBig">${nb?'🏆':'⏱️'}</div><h2>${nb?'New best!':'Time up!'}</h2>
+      <div class="bzPts">${r.score}<small>points</small></div>
+      <div class="bzStats"><div><b>${r.good}</b><small>correct</small></div><div><b>${acc}%</b><small>accuracy</small></div><div><b>🔥${r.best}</b><small>best streak</small></div></div>
+      ${coins?`<p class="bzCoin">+${coins} 🪙</p>`:''}
+      ${r.miss.length?`<details class="bzMiss"><summary>📖 Learn from ${r.miss.length} mistake${r.miss.length>1?'s':''}</summary>${r.miss.slice(0,12).map(m=>`<div><b>${esc(m.q[0])}</b><span>✅ ${esc(m.ans)}</span><p>💡 ${esc(m.q[6]||'')}</p></div>`).join('')}</details>`:''}
+      <div class="row"><button class="btn" id="bzHome">Genres</button><button class="btn gold" id="bzAgain">⚡ Play again</button></div></div>`);
+    $('bzHome').onclick=()=>{closeModal();open();show('blitz');};$('bzAgain').onclick=()=>{closeModal();start(r.key);};}
+  function quit(){if(g){cancelAnimationFrame(raf);clearTimeout(tmr);g=null;}open();show('blitz');}
+  function init(){$('bzList').addEventListener('click',e=>{const t=e.target.closest('.bzG');if(t)start(t.dataset.g);});
+    $('bzBack').onclick=()=>FE.goHub();$('bzQuit').onclick=quit;}
+  function back(){if($('blitzPlay').classList.contains('on')){quit();return'stay';}if($('blitz').classList.contains('on')){FE.goHub();return'stay';}return null;}
+  function summary(){const b=S();return Math.max(0,...Object.values(b).map(Number).filter(x=>!isNaN(x)));}
+  return{init,open,back,summary,_start:start,_finish:finish};
+})();
+
+FE.init();QZ.init();KC.init();VISA.init();BZ.init();$('homeHub').onclick=()=>FE.goHub();
 </script>
 <script>
 window.appBack=function(){
